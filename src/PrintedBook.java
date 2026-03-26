@@ -12,6 +12,6 @@ public class PrintedBook extends Title{
 
     @Override
     protected double calculatePoints() {
-        return 0;
+        return this.pages * convertLiteratureType() * this.copies;
     }
 }

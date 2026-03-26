@@ -12,6 +12,6 @@ public class AudioBook extends Title{
 
     @Override
     protected double calculatePoints() {
-        return 0;
+        return (this.durationInMinutes * 0.5) * convertLiteratureType() * this.copies;
     }
 }

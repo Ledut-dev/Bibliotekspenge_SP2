@@ -13,7 +13,11 @@ public class Author {
         titles.add(title);
     }
     public double calculateRoyalties(){
-        return 0;
+        double total = 0;
+        for (Title title : titles){
+            total += title.calculateRoyalty();
+        }
+        return total;
     }
 
     public String getName(){
